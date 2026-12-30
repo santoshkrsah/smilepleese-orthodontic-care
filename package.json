@@ -1,13 +1,13 @@
 {
   "name": "smile-pleese-site",
   "version": "1.0.0",
-  "description": "",
+  "description": "Website for Smile Pleese Orthodontic Care, Godda",
   "scripts": {
     "build": "node build.mjs"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "devDependencies": {
     "@fontsource-variable/anek-devanagari": "^5.3.1",
@@ -16,5 +16,10 @@
     "esbuild": "^0.28.2",
     "three": "^0.188.0"
   },
-  "private": true
+  "private": true,
+  "homepage": "https://smilepleese-orthodontic-care.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/santoshkrsah/smilepleese-orthodontic-care.git"
+  }
 }
