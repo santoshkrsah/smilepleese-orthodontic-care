@@ -1,6 +1,8 @@
 // Page templates. `npm run build` writes these to site/*.html
 // data-t keys are translated by src/hi.js
 const WA = 'https://wa.me/916205025187', TEL = 'tel:+916205025187', IG = 'https://www.instagram.com/smilepleese_orthodontic_care';
+// Address of the live site, needed for the picture in shared links. Change it when the domain changes.
+const SITE = 'https://smilepleese-orthodontic-care.netlify.app/';
 // Fill these in when the clinic sends them, then run `npm run build`. Empty ones are not shown on the site.
 const CLINIC = { street: '', timings: '', registration: '' };
 const wa = (text) => WA + (text ? '?text=' + encodeURIComponent(text) : '');
@@ -41,7 +43,13 @@ function shell({ title, desc, home, body, script, at }) {
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
-<meta property="og:image" content="img/treating.webp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Smile Pleese Orthodontic Care">
+<meta property="og:image" content="${SITE}img/share.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Your orthodontist in Godda, and your dentist too. A 3D model of teeth with red braces.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
