@@ -1,0 +1,20 @@
+{
+  "name": "smile-pleese-site",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  },
+  "private": true
+}

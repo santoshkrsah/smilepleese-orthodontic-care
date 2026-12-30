@@ -1,0 +1,10 @@
+# The finished website is the "site" folder
+[build]
+  command = "npm run build"
+  publish = "site"
+
+# Preview only: keeps the site out of Google. Remove this block when the site goes live.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
