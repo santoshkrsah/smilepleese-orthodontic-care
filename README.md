@@ -2,9 +2,9 @@
 
 Website for Dr. Smriti K, orthodontist and dentist in Godda, Jharkhand. Patients can see what the clinic treats, watch how braces and aligners work on a 3D model, and book on WhatsApp.
 
-**[Open the live site](https://smilepleese-orthodontic-care.netlify.app/)** · **[Watch the full video](presentation/smile-pleese-website.mp4)** (1 min 23 s) · **[Read the PDF](presentation/smile-pleese-website.pdf)** (14 slides)
+**[Open the live site](https://smilepleese-orthodontic-care.netlify.app/)** · **[Watch the full video](presentation/smile-pleese-website-web.mp4)** (1 min 23 s) · **[Read the PDF](presentation/smile-pleese-website.pdf)** (14 slides)
 
-[![Moving preview of the home page, the 3D braces story and the before and after sliders](presentation/screenshots/preview.webp)](presentation/smile-pleese-website.mp4)
+[![Moving preview of the home page, the 3D braces story and the before and after sliders](presentation/screenshots/preview.webp)](presentation/smile-pleese-website-web.mp4)
 
 ## Screenshots
 
@@ -63,7 +63,7 @@ Then open `site/index.html` in a browser.
 | `src/common.js`, `src/page.js` | Menu, language switch and the other pages |
 | `site/` | The finished website. The HTML, `app.js` and `page.js` are made by the build, so edit them in `src/` |
 | `site/style.css`, `site/img/`, `site/fonts/` | Styles, photos and fonts, edited directly |
-| `presentation/` | Video, PDF and screenshots |
+| `presentation/` | Video, PDF and screenshots. `smile-pleese-website.mp4` is the full quality video, the `-web` copy is smaller |
 
 Clinic address, timings and registration number go in `CLINIC` at the top of `src/pages.mjs`. Empty ones stay hidden on the site.
 
